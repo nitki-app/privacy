@@ -1,7 +1,7 @@
 <!-- ru -->
 # Политика конфиденциальности приложения Nitki
 
-Действует с 27 ноября 2026 года.
+Действует с 23 декабря 2026 года.
 
 Приложение Nitki делает схемы для вышивки крестом из ваших фото, открывает схемы из файлов и помогает вышивать по ним. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Всё считается на вашем телефоне. Эта политика говорит, что происходит с вашими данными, — коротко: само приложение не собирает ничего, по чему вас можно узнать.
 
@@ -11,7 +11,7 @@
 
 ## Счётчики шагов
 
-Чтобы понять, где людям трудно, мы считаем, сколько человек доходит до каждого шага: первый запуск, фото выбрано, схема готова, схема сделана меньше, схема сделана больше, открыт экран «Оплата схем», куплена одна схема или безлимит, показана карточка «Сделать ещё одну схему?», нажата на ней кнопка «Выбрать фото». Приложение только отправляет об этом короткие сообщения: одно о каждом шаге и только один раз за установку — название шага, версия Nitki, язык и регион телефона и отметка о том, впервые ли установлено приложение или обновлено с прежней версии (или восстановлено из копии Android). В сообщении нет ни имени, ни адреса, ни номера телефона, ни кода, по которому можно было бы узнать телефон или установку, ни фото, ни схем и их названий. Узнать вас по этим сообщениям нельзя — поэтому и удалить «ваши» записи отдельно невозможно: их не отличить от чужих.
+Чтобы понять, где людям трудно, мы считаем, сколько человек доходит до каждого шага: первый запуск, фото выбрано, схема готова, схема открыта из файла, схема сделана меньше, схема сделана больше, открыт экран «Оплата схем» — от схемы или из «Моих схем», нажата кнопка «Купить одну схему» или «Купить безлимит», окно Google Play закрыто без покупки, покупка не прошла, оплата ещё проходит, куплена одна схема или безлимит, открыт экран «Сохранить схему», урок открыт, урок пройден, открыт образец, открыт пример, изменена фирма ниток, открыт список всех фирм, показана картинка вышивки, показан лист PDF, картинка вышивки отправлена или сохранена, показана карточка о вашей схеме, нажата на ней кнопка «Открыть схему». Приложение только отправляет об этом короткие сообщения: одно о каждом шаге и только один раз за установку — название шага, версия Nitki, язык и регион телефона и отметка о том, впервые ли установлено приложение или обновлено с прежней версии (или восстановлено из копии Android). В сообщении нет ни имени, ни адреса, ни номера телефона, ни кода, по которому можно было бы узнать телефон или установку, ни фото, ни схем и их названий. Узнать вас по этим сообщениям нельзя — поэтому и удалить «ваши» записи отдельно невозможно: их не отличить от чужих.
 
 Сообщения принимает небольшая программа в нашем аккаунте Google (Google Apps Script), числа хранятся в Google-таблице. Передача зашифрована (HTTPS). К хранению у Google применяется политика конфиденциальности Google: https://policies.google.com/privacy
 
@@ -64,7 +64,7 @@
 <!-- en -->
 # Nitki Privacy Policy
 
-Effective November 27, 2026.
+Effective December 23, 2026.
 
 Nitki makes cross-stitch patterns from your photos, opens patterns from files and helps you stitch from them. It is published by Maksim Khoroshilov, IE, Armenia. Everything is computed on your phone. This policy says what happens to your data; in short, the app itself collects nothing that could tell who you are.
 
@@ -74,7 +74,7 @@ Almost nothing. Nitki has no accounts, sign-up, ads or crash reports. We have no
 
 ## Step counters
 
-To see which steps people find hard, we count how many reach each step: first launch, photo chosen, pattern ready, pattern made smaller, pattern made larger, the Pay for patterns screen opened, one pattern or unlimited patterns bought, the “Make another pattern?” card shown, and Choose a photo tapped on it. The app only sends short messages about this: one for each step, and only once per install — the name of the step, the Nitki version, the language and region of the phone, and a yes-or-no mark of whether the app was newly installed or updated from an earlier version (or restored from the Android backup). The message holds no name, address or phone number, no code that could identify the phone or the install, and no photos, patterns or their names. These messages cannot tell who you are, so “your” records cannot be deleted separately either: there is no telling them from anyone else's.
+To see which steps people find hard, we count how many reach each step: first launch, photo chosen, pattern ready, a pattern opened from a file, pattern made smaller, pattern made larger, the Pay for patterns screen opened — from a pattern or from My patterns, Buy one pattern or Buy unlimited tapped, the Google Play window closed without buying, the purchase didn’t go through, the payment still going through, one pattern or unlimited patterns bought, the Save the pattern screen opened, the lesson opened, the lesson finished, the sample opened, an example opened, the thread brand changed, the list of all brands opened, the picture of the stitching shown, the PDF page shown, the picture of the stitching sent or saved, the card about your pattern shown, and Open the pattern tapped on it. The app only sends short messages about this: one for each step, and only once per install — the name of the step, the Nitki version, the language and region of the phone, and a yes-or-no mark of whether the app was newly installed or updated from an earlier version (or restored from the Android backup). The message holds no name, address or phone number, no code that could identify the phone or the install, and no photos, patterns or their names. These messages cannot tell who you are, so “your” records cannot be deleted separately either: there is no telling them from anyone else's.
 
 The messages are received by a small program in our Google account (Google Apps Script), and the numbers are kept in a Google spreadsheet. The transfer is encrypted (HTTPS). Google's privacy policy applies to the storage: https://policies.google.com/privacy
 
