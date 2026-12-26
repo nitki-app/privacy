@@ -1,13 +1,13 @@
 <!-- ru -->
 # Политика конфиденциальности приложения Nitki
 
-Действует с 23 декабря 2026 года.
+Действует с 26 декабря 2026 года.
 
 Приложение Nitki делает схемы для вышивки крестом из ваших фото, открывает схемы из файлов и помогает вышивать по ним. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Всё считается на вашем телефоне. Эта политика говорит, что происходит с вашими данными, — коротко: само приложение не собирает ничего, по чему вас можно узнать.
 
 ## Что мы собираем
 
-Почти ничего. В приложении нет аккаунтов, регистрации, рекламы и отчётов о сбоях. Серверов для ваших фото и схем у нас нет: они остаются на телефоне, пока вы сами их не отправите. Само приложение отправляет только одно — обезличенные счётчики шагов, о них следующий раздел. От вас лично мы можем получить только письмо, если вы сами решите нам написать: раздел «Если вы нам напишете».
+Почти ничего. В приложении нет аккаунтов, регистрации, рекламы и отчётов о сбоях. Серверов для ваших фото и схем у нас нет: они остаются на телефоне, пока вы сами их не отправите; кроме того, их копию может хранить сам Android — раздел «Резервная копия Android». Само приложение отправляет только одно — обезличенные счётчики шагов, о них следующий раздел. От вас лично мы можем получить только письмо, если вы сами решите нам написать: раздел «Если вы нам напишете».
 
 ## Счётчики шагов
 
@@ -15,11 +15,11 @@
 
 Сообщения принимает небольшая программа в нашем аккаунте Google (Google Apps Script), числа хранятся в Google-таблице. Передача зашифрована (HTTPS). К хранению у Google применяется политика конфиденциальности Google: https://policies.google.com/privacy
 
-Выключить счётчики можно в «Настройках» → «Обезличенные счётчики»: тогда приложение ничего не отправляет, ещё не отправленное стирается, а шаги, пройденные при выключенных счётчиках, не отправляются и после того, как вы включите их снова. Без сети сообщения ждут и уходят, когда сеть появится. Для этого у приложения с версии 1.0.6 есть разрешение на доступ в интернет; больше само приложение ничего по сети не отправляет.
+Выключить счётчики можно в «Настройках» → «Обезличенные счётчики»: тогда приложение ничего не отправляет, ещё не отправленное стирается, а шаги, пройденные при выключенных счётчиках, не отправляются и после того, как вы включите их снова. Без сети сообщения ждут и уходят, когда сеть появится и вы снова откроете приложение, вернётесь в него или дойдёте до следующего шага. Для этого у приложения с версии 1.0.6 есть разрешение на доступ в интернет; больше само приложение ничего по сети не отправляет.
 
 ## Фото, файлы и схемы
 
-Фото вы выбираете сами, в системном окне выбора фото, а файлы схем — в системном окне выбора файла; доступа ко всей памяти телефона у приложения нет. Главное на фото — человека или животное — приложение находит на телефоне, встроенной в него моделью. Кадрированное фото, PDF, открытый в приложении, и схема хранятся в памяти приложения на вашем телефоне. Отметки вышитого и история вышивания — в какие дни, сколько времени и сколько стежков вы вышивали, ваши цели — хранятся в самой схеме и попадают в её копию вместе с фото или PDF: кому вы отправите копию, тот увидит и их. «Мои нитки», свои палитры и данные магазина, которые вы введёте, тоже хранятся только на телефоне; данные магазина печатаются на листах ваших схем.
+Фото вы выбираете сами, в системном окне выбора фото, а файлы схем — в системном окне выбора файла; доступа ко всей памяти телефона у приложения нет. Главное на фото — человека или животное — приложение находит на телефоне, встроенной в него моделью. Кадрированное фото, PDF, открытый в приложении, и схема хранятся в памяти приложения на вашем телефоне. Отметки вышитого и история вышивания — в какие дни, сколько времени и сколько стежков вы вышивали, ваши цели — хранятся в самой схеме и попадают в её копию вместе с фото или PDF: кому вы отправите копию, тот увидит и их. «Мои нитки», свои палитры и данные магазина, которые вы введёте, тоже хранятся на телефоне; данные магазина печатаются на листах ваших схем.
 
 Файлы PDF, OXS и PNG, список покупок и копии схем — в том числе отправленные кнопкой «Отправить на другое устройство» — попадают только туда, куда вы сами их сохраните, отправите или напечатаете: в папку телефона через системное окно «Сохранить», через системное окно «Поделиться» или в службу печати, которую вы выберете в окне печати Android.
 
@@ -29,7 +29,7 @@
 
 ## Покупки
 
-Покупки проводит приложение Google Play. Платёжные данные обрабатывает Google, мы их не получаем. Приложение узнаёт от Google Play только одно: что покупка совершена. К покупкам применяется политика конфиденциальности Google: https://policies.google.com/privacy Часть Google Play, встроенная в приложение для оплаты, может отправлять Google свои служебные записи о том, как работает оплата; к ним применяется та же политика конфиденциальности Google.
+Покупки проводит приложение Google Play. Платёжные данные обрабатывает Google, мы их не получаем. Приложение узнаёт от Google Play цены одной схемы и безлимита. О покупке оно узнаёт, что с ней стало: она совершена, не прошла, оплата ещё проходит или окно Google Play закрыто без покупки. При восстановлении покупок приложение узнаёт ещё, что было куплено раньше в вашем аккаунте Google. К покупкам применяется политика конфиденциальности Google: https://policies.google.com/privacy Часть Google Play, встроенная в приложение для оплаты, может отправлять Google свои служебные записи о том, как работает оплата; к ним применяется та же политика конфиденциальности Google.
 
 ## Оценка в Google Play
 
@@ -43,7 +43,7 @@
 
 ## Резервная копия Android
 
-Если в телефоне включено резервное копирование Google, Android сам хранит копию данных приложения в вашем аккаунте Google, как и данных других приложений; нам она недоступна. В копию идут схемы с отметками, настройки, «Мои нитки» и палитры, а фото и PDF схем — сколько поместится в место, которое Android даёт приложению: после восстановления у некоторых схем фото может не оказаться, схема и отметки при этом на месте. Корзина и напоминания в копию не идут. Выключить копирование можно в настройках телефона.
+Если в телефоне включено резервное копирование Google, Android сам хранит копию данных приложения в вашем аккаунте Google, как и данных других приложений; нам она недоступна. В копию идут схемы с отметками, настройки, «Мои нитки», палитры и данные магазина с логотипом, а фото и PDF схем — сколько поместится в место, которое Android даёт приложению: после восстановления у некоторых схем фото может не оказаться, схема и отметки при этом на месте. Корзина и напоминания в копию не идут. Выключить копирование можно в настройках телефона.
 
 ## Хранение и удаление
 
@@ -64,13 +64,13 @@
 <!-- en -->
 # Nitki Privacy Policy
 
-Effective December 23, 2026.
+Effective December 26, 2026.
 
 Nitki makes cross-stitch patterns from your photos, opens patterns from files and helps you stitch from them. It is published by Maksim Khoroshilov, IE, Armenia. Everything is computed on your phone. This policy says what happens to your data; in short, the app itself collects nothing that could tell who you are.
 
 ## What we collect
 
-Almost nothing. Nitki has no accounts, sign-up, ads or crash reports. We have no servers for your photos and patterns: they stay on your phone unless you send them yourself. By itself the app sends one thing only: anonymous step counters, described in the next section. From you personally we may receive only an email, if you choose to write to us: see “If you write to us”.
+Almost nothing. Nitki has no accounts, sign-up, ads or crash reports. We have no servers for your photos and patterns: they stay on your phone unless you send them yourself; besides, Android itself may keep a copy of them — see “Android backup”. By itself the app sends one thing only: anonymous step counters, described in the next section. From you personally we may receive only an email, if you choose to write to us: see “If you write to us”.
 
 ## Step counters
 
@@ -78,11 +78,11 @@ To see which steps people find hard, we count how many reach each step: first la
 
 The messages are received by a small program in our Google account (Google Apps Script), and the numbers are kept in a Google spreadsheet. The transfer is encrypted (HTTPS). Google's privacy policy applies to the storage: https://policies.google.com/privacy
 
-You can turn the counters off in Settings → Anonymous counters: then the app sends nothing, anything not yet sent is erased, and steps passed while the counters are off are not sent later, after you turn them on again. Without a connection the messages wait and go out once the connection is back. For this, from version 1.0.6 the app has permission to use the internet; the app itself sends nothing else over the network.
+You can turn the counters off in Settings → Anonymous counters: then the app sends nothing, anything not yet sent is erased, and steps passed while the counters are off are not sent later, after you turn them on again. Without a connection the messages wait and go out the next time you open the app, come back to it or reach another step while connected. For this, from version 1.0.6 the app has permission to use the internet; the app itself sends nothing else over the network.
 
 ## Photos, files and patterns
 
-You choose a photo yourself, through the system photo picker, and pattern files through the system file picker; the app has no access to the rest of your phone's storage. The app finds the subject of a photo, a person or an animal, on the phone, with a model built into it. The cropped photo, a PDF you open in the app, and the pattern are kept in the app's storage on your phone. Your stitching marks and stitching history — on which days, for how long and how many stitches you stitched, and your goals — are kept in the pattern itself and go into its copy along with the photo or PDF, so whoever you send a copy to will see them too. My threads, your palettes and the shop details you enter are also kept only on the phone; the shop details are printed on your pattern pages.
+You choose a photo yourself, through the system photo picker, and pattern files through the system file picker; the app has no access to the rest of your phone's storage. The app finds the subject of a photo, a person or an animal, on the phone, with a model built into it. The cropped photo, a PDF you open in the app, and the pattern are kept in the app's storage on your phone. Your stitching marks and stitching history — on which days, for how long and how many stitches you stitched, and your goals — are kept in the pattern itself and go into its copy along with the photo or PDF, so whoever you send a copy to will see them too. My threads, your palettes and the shop details you enter are also kept on the phone; the shop details are printed on your pattern pages.
 
 PDF, OXS and PNG files, the shopping list and copies of patterns, including the ones sent with Send to another device, go only where you save, send or print them yourself: into a folder of your phone through the system's save dialog, out through the system share sheet, or to the print service you choose in Android's print dialog.
 
@@ -92,7 +92,7 @@ Reminders are scheduled by the phone itself: for them, the app sends nothing any
 
 ## Purchases
 
-Purchases are handled by the Google Play app. Google handles the payment details; we never receive them. The app learns only one thing from Google Play: that a purchase was made. Google's privacy policy applies to purchases: https://policies.google.com/privacy The part of Google Play built into the app for payments may send Google its own service records about how payments work; the same Google privacy policy applies to them.
+Purchases are handled by the Google Play app. Google handles the payment details; we never receive them. From Google Play the app learns the prices of one pattern and of unlimited patterns, and what became of a purchase: it was made, it didn’t go through, the payment is still going through, or the Google Play window was closed without buying. When purchases are restored, the app also learns what was bought before with your Google account. Google's privacy policy applies to purchases: https://policies.google.com/privacy The part of Google Play built into the app for payments may send Google its own service records about how payments work; the same Google privacy policy applies to them.
 
 ## Rating on Google Play
 
@@ -106,7 +106,7 @@ We use this only to answer you and to fix errors. We delete the email one year a
 
 ## Android backup
 
-If Google backup is on in your phone, Android itself keeps a copy of the app's data in your Google account, as it does for other apps; we have no access to it. The copy holds your patterns with their marks, your settings, My threads and palettes, and as many pattern photos and PDFs as fit into the space Android gives the app: after a restore some patterns may come back without their photo, with the pattern and marks intact. The trash and reminders are not copied. You can turn backup off in your phone's settings.
+If Google backup is on in your phone, Android itself keeps a copy of the app's data in your Google account, as it does for other apps; we have no access to it. The copy holds your patterns with their marks, your settings, My threads, palettes and the shop details with the logo, and as many pattern photos and PDFs as fit into the space Android gives the app: after a restore some patterns may come back without their photo, with the pattern and marks intact. The trash and reminders are not copied. You can turn backup off in your phone's settings.
 
 ## Keeping and deleting data
 
